@@ -1,0 +1,13 @@
+{
+    "allowlist": [
+        {
+            "vendor_id": "0x0000",
+            "product_id": "0x0000",
+            "serial_num": "TRUSTED_SERIAL_1234",
+            "comment": "Example Trusted Drive"
+        }
+    ],
+    "log_file": "usb_monitor.log",
+    "block_mode": "eject",
+    "monitor_file_events": true
+}
